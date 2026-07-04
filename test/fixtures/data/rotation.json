@@ -1,0 +1,4 @@
+[
+  { "artist": "test-artist", "slug": "labeled-work" },
+  { "artist": "test-artist", "slug": "unlabeled-work" }
+]

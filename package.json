@@ -1,0 +1,38 @@
+{
+  "name": "art-frame",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev --turbopack",
+    "build": "npm run validate-data && next build",
+    "start": "next start",
+    "lint": "eslint",
+    "test": "vitest run",
+    "validate-data": "tsx scripts/validate-data.ts",
+    "add-artist": "tsx scripts/add-artist.ts",
+    "label:status": "tsx scripts/label-status.ts",
+    "fetch-label-images": "tsx scripts/fetch-label-images.ts"
+  },
+  "dependencies": {
+    "next": "15.5.20",
+    "react": "19.1.0",
+    "react-dom": "19.1.0",
+    "zod": "^4.4.3"
+  },
+  "devDependencies": {
+    "@eslint/eslintrc": "^3",
+    "@tailwindcss/postcss": "^4",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "cheerio": "^1.2.0",
+    "eslint": "^9",
+    "eslint-config-next": "15.5.20",
+    "playwright": "^1.61.1",
+    "sharp": "^0.35.3",
+    "tailwindcss": "^4",
+    "tsx": "^4.23.0",
+    "typescript": "^5",
+    "vitest": "^4.1.9"
+  }
+}

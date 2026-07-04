@@ -1,0 +1,22 @@
+[
+  {
+    "slug": "labeled-work",
+    "title": "A Labeled Work",
+    "year": "1931",
+    "style": "Surrealism",
+    "genre": "landscape",
+    "media": "oil, canvas",
+    "imageUrl": "https://uploads.wikiart.org/images/test-artist/labeled-work.jpg",
+    "imageUrlLarge": "https://uploads.wikiart.org/images/test-artist/labeled-work.jpg!Large.jpg"
+  },
+  {
+    "slug": "unlabeled-work",
+    "title": "An Unlabeled Work",
+    "year": null,
+    "style": null,
+    "genre": null,
+    "media": null,
+    "imageUrl": "https://uploads.wikiart.org/images/test-artist/unlabeled-work.jpg",
+    "imageUrlLarge": "https://uploads.wikiart.org/images/test-artist/unlabeled-work.jpg!Large.jpg"
+  }
+]
