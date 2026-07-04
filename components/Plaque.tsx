@@ -26,9 +26,10 @@ export default function Plaque({
   label: Label | null;
 }) {
   const media = displayMedia(work.media);
-  const rawDescriptor = [work.genre, work.style].filter(Boolean).join(" · ");
-  const descriptor = rawDescriptor
-    ? rawDescriptor.charAt(0).toUpperCase() + rawDescriptor.slice(1)
+  // Unlabeled days show the genre as a quiet object line; the style tag
+  // stays off the wall — it reads as database, not museum.
+  const descriptor = work.genre
+    ? work.genre.charAt(0).toUpperCase() + work.genre.slice(1)
     : "";
 
   return (
